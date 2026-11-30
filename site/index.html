@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Big Three — Bleach · Naruto · One Piece</title>
+  <meta name="description" content="A fan-made guide to the Big Three of shōnen anime: Bleach, Naruto and One Piece — key art, series timelines and profiles of their most important characters." />
+  <meta name="theme-color" content="#07090f" />
+  <link rel="icon" href="images/bleach-cover.webp" />
+  <link rel="stylesheet" href="styles.css?v=2.0.0" />
+</head>
+<body>
+  <a class="skip-link" href="#catalog">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#top" aria-label="The Big Three, back to top">
+        <span class="brand-mark">BIG<span>3</span></span>
+        <span class="brand-sub">Shōnen Legends</span>
+      </a>
+      <nav class="site-nav" aria-label="Sections">
+        <a href="#bleach">Bleach</a>
+        <a href="#naruto">Naruto</a>
+        <a href="#one-piece">One Piece</a>
+        <a href="#timeline">Timeline</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="wrap hero-inner">
+        <p class="eyebrow">Three series · One generation</p>
+        <h1 id="hero-title">The Big <em>Three</em></h1>
+        <p class="lede">
+          Bleach, Naruto and One Piece carried shōnen manga through the 2000s and never really left.
+          Explore what each world is about, then meet the characters who defined it.
+        </p>
+        <dl class="hero-stats">
+          <div><dt>Series</dt><dd>3</dd></div>
+          <div><dt>Characters</dt><dd>45</dd></div>
+          <div><dt>Episodes</dt><dd>1,000+</dd></div>
+        </dl>
+        <div class="hero-covers" id="hero-covers" aria-label="Featured series"></div>
+      </div>
+    </section>
+
+    <section class="catalog" id="catalog" aria-labelledby="catalog-title">
+      <div class="wrap">
+        <div class="catalog-head">
+          <div>
+            <h2 id="catalog-title">The collection</h2>
+            <p class="muted">Filter by series, search a name, or star the characters you want to keep.</p>
+          </div>
+          <div class="catalog-tools">
+            <label class="search">
+              <span class="visually-hidden">Search characters</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m21 21-4.35-4.35M17 10.5a6.5 6.5 0 1 1-13 0 6.5 6.5 0 0 1 13 0Z" /></svg>
+              <input id="search" type="search" placeholder="Search characters…  ( press / )" autocomplete="off" />
+            </label>
+            <button class="random-btn" id="random" type="button" title="Open a random character profile">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M21 3l-7.5 7.5M8 21H3v-5M3 21l7.5-7.5M21 16v5h-5M14 14l7 7M3 8V3h5M10 10 3 3" /></svg>
+              Surprise me
+            </button>
+          </div>
+        </div>
+
+        <div class="pills" id="pills" role="tablist" aria-label="Filter by series"></div>
+        <div id="series-list" class="series-list" aria-live="polite"></div>
+        <p class="empty" id="empty" hidden>No characters match that search. Try another name.</p>
+      </div>
+    </section>
+
+    <section class="timeline-section" id="timeline" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="catalog-head">
+          <div>
+            <h2 id="timeline-title">The Big Three era</h2>
+            <p class="muted">From first chapters to the comebacks — how the three series shaped two decades.</p>
+          </div>
+        </div>
+        <ol class="timeline" id="timeline-list"></ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="brand-mark small">BIG<span>3</span></p>
+      <p>
+        Fan project — all artwork and characters belong to their original creators and rights holders.
+        Metadata and imagery sourced from AniList. Built with static HTML and served by Nginx.
+      </p>
+      <p class="version" id="version">v2.0.0</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <div class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-name" tabindex="-1">
+      <button class="modal-close" type="button" aria-label="Close" data-close>&times;</button>
+      <img id="modal-img" class="modal-img" src="" alt="" />
+      <div class="modal-body">
+        <p class="modal-series" id="modal-series"></p>
+        <h3 id="modal-name"></h3>
+        <p class="modal-role" id="modal-role"></p>
+        <p class="modal-desc" id="modal-desc"></p>
+        <div class="modal-actions">
+          <button class="ghost-btn" id="modal-fav" type="button" aria-pressed="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.5 6 .8-4.4 4.2 1.1 6-5.3-2.9-5.3 2.9 1.1-6L3.4 9.8l6-.8z" /></svg>
+            <span id="modal-fav-label">Save to favourites</span>
+          </button>
+          <button class="ghost-btn" id="modal-share" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-1.5 1.5M14 11a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l1.5-1.5" /></svg>
+            <span>Copy link</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js?v=2.0.0"></script>
+</body>
+</html>
